@@ -1,0 +1,19 @@
+﻿group,comparison,paired_runs,mean_SA_advantage_pct_of_NEH_D,SA_wins,ties,ILS_wins
+100_10,ILS-SA vs ILS_same_d,40,-0.071395,15,7,18
+100_20,ILS-SA vs ILS_same_d,40,-0.006185,19,1,20
+100_5,ILS-SA vs ILS_same_d,40,-0.003223,7,20,13
+20_10,ILS-SA vs ILS_same_d,40,-0.017105,17,11,12
+20_20,ILS-SA vs ILS_same_d,40,0.030412,18,9,13
+20_5,ILS-SA vs ILS_same_d,40,-0.01581,0,39,1
+50_10,ILS-SA vs ILS_same_d,40,0.180245,23,3,14
+50_20,ILS-SA vs ILS_same_d,40,0.008548,22,0,18
+50_5,ILS-SA vs ILS_same_d,40,-0.021206,0,34,6
+100_10,ILS-SA vs ILS_tuned,40,-0.060034,17,7,16
+100_20,ILS-SA vs ILS_tuned,40,-0.008845,19,1,20
+100_5,ILS-SA vs ILS_tuned,40,-0.008043,7,20,13
+20_10,ILS-SA vs ILS_tuned,40,-0.003101,16,12,12
+20_20,ILS-SA vs ILS_tuned,40,0.018485,18,9,13
+20_5,ILS-SA vs ILS_tuned,40,-0.01581,0,39,1
+50_10,ILS-SA vs ILS_tuned,40,0.143185,22,3,15
+50_20,ILS-SA vs ILS_tuned,40,-0.002912,20,1,19
+50_5,ILS-SA vs ILS_tuned,40,-0.019266,1,33,6
