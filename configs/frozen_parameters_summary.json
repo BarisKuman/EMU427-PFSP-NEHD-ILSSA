@@ -1,0 +1,15 @@
+{
+  "cooling_schedule": "time_normalized_geometric",
+  "virtual_cooling_levels_L": 100,
+  "groups": {
+    "20x5":   {"budget_sec": 6,  "ILS_SA": {"c_T": 0.5,  "alpha": 0.9,  "d": 2}, "ILS_same_d": {"d": 2}, "ILS_tuned": {"d": 1}},
+    "20x10":  {"budget_sec": 6,  "ILS_SA": {"c_T": 0.5,  "alpha": 0.9,  "d": 1}, "ILS_same_d": {"d": 1}, "ILS_tuned": {"d": 1}},
+    "20x20":  {"budget_sec": 6,  "ILS_SA": {"c_T": 1.0,  "alpha": 0.9,  "d": 1}, "ILS_same_d": {"d": 1}, "ILS_tuned": {"d": 1}},
+    "50x5":   {"budget_sec": 20, "ILS_SA": {"c_T": 0.25, "alpha": 0.9,  "d": 3}, "ILS_same_d": {"d": 3}, "ILS_tuned": {"d": 3}},
+    "50x10":  {"budget_sec": 20, "ILS_SA": {"c_T": 0.5,  "alpha": 0.95, "d": 1}, "ILS_same_d": {"d": 1}, "ILS_tuned": {"d": 1}},
+    "50x20":  {"budget_sec": 20, "ILS_SA": {"c_T": 1.0,  "alpha": 0.95, "d": 1}, "ILS_same_d": {"d": 1}, "ILS_tuned": {"d": 1}},
+    "100x5":  {"budget_sec": 20, "ILS_SA": {"c_T": 0.25, "alpha": 0.9,  "d": 1}, "ILS_same_d": {"d": 1}, "ILS_tuned": {"d": 1}},
+    "100x10": {"budget_sec": 60, "ILS_SA": {"c_T": 0.25, "alpha": 0.99, "d": 1}, "ILS_same_d": {"d": 1}, "ILS_tuned": {"d": 1}},
+    "100x20": {"budget_sec": 60, "ILS_SA": {"c_T": 1.0,  "alpha": 0.9,  "d": 1}, "ILS_same_d": {"d": 1}, "ILS_tuned": {"d": 1}}
+  }
+}

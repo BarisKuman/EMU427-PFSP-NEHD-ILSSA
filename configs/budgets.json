@@ -1,0 +1,15 @@
+{
+  "pilot_candidate_budgets_sec": [6, 20, 60],
+  "coarse_tuning_budget_fraction": 0.25,
+  "selected_group_budgets_sec": {
+    "20x5": 6,
+    "20x10": 6,
+    "20x20": 6,
+    "50x5": 20,
+    "50x10": 20,
+    "50x20": 20,
+    "100x5": 20,
+    "100x10": 60,
+    "100x20": 60
+  }
+}

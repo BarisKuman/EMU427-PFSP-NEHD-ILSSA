@@ -1,0 +1,11 @@
+{
+  "partition_indices": {
+    "pilot": ["00", "01", "02"],
+    "tuning": ["03", "04", "05"],
+    "holdout_test": ["06", "07", "08", "09"]
+  },
+  "deterministic_baseline_seed": 0,
+  "tuning_full_seed_count": 3,
+  "tuning_full_seeds": [1, 2, 3],
+  "holdout_test_seeds": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+}
