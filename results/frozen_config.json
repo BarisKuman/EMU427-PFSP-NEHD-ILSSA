@@ -1,0 +1,211 @@
+{
+  "software_version": "1.0.0",
+  "created_utc": "2026-12-09T19:57:58+00:00",
+  "split": {
+    "pilot_test": [
+      0,
+      1,
+      2
+    ],
+    "train": [
+      3,
+      4,
+      5
+    ],
+    "final_holdout": [
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  "cooling_levels": 100,
+  "adaptive": false,
+  "stagnation_threshold": 15,
+  "groups": {
+    "20_5": {
+      "seconds": 6.0,
+      "ils_sa": {
+        "params": {
+          "temp_factor": 0.5,
+          "alpha": 0.9,
+          "swaps": 2
+        },
+        "train_score_pct": -3.2481955
+      },
+      "ils": {
+        "params": {
+          "swaps": 1
+        },
+        "train_score_pct": -3.2481955
+      }
+    },
+    "20_10": {
+      "seconds": 6.0,
+      "ils_sa": {
+        "params": {
+          "temp_factor": 0.5,
+          "alpha": 0.9,
+          "swaps": 1
+        },
+        "train_score_pct": -3.0837378
+      },
+      "ils": {
+        "params": {
+          "swaps": 1
+        },
+        "train_score_pct": -2.9823021
+      }
+    },
+    "20_20": {
+      "seconds": 6.0,
+      "ils_sa": {
+        "params": {
+          "temp_factor": 1.0,
+          "alpha": 0.9,
+          "swaps": 1
+        },
+        "train_score_pct": -3.3986253
+      },
+      "ils": {
+        "params": {
+          "swaps": 1
+        },
+        "train_score_pct": -3.2238396
+      }
+    },
+    "50_5": {
+      "seconds": 20.0,
+      "ils_sa": {
+        "params": {
+          "temp_factor": 0.25,
+          "alpha": 0.9,
+          "swaps": 3
+        },
+        "train_score_pct": -0.4677215
+      },
+      "ils": {
+        "params": {
+          "swaps": 3
+        },
+        "train_score_pct": -0.4677215
+      }
+    },
+    "50_10": {
+      "seconds": 20.0,
+      "ils_sa": {
+        "params": {
+          "temp_factor": 0.5,
+          "alpha": 0.95,
+          "swaps": 1
+        },
+        "train_score_pct": -4.1349708
+      },
+      "ils": {
+        "params": {
+          "swaps": 1
+        },
+        "train_score_pct": -4.040181
+      }
+    },
+    "50_20": {
+      "seconds": 20.0,
+      "ils_sa": {
+        "params": {
+          "temp_factor": 1.0,
+          "alpha": 0.95,
+          "swaps": 1
+        },
+        "train_score_pct": -3.6666136
+      },
+      "ils": {
+        "params": {
+          "swaps": 1
+        },
+        "train_score_pct": -3.6903488
+      }
+    },
+    "100_5": {
+      "seconds": 20.0,
+      "ils_sa": {
+        "params": {
+          "temp_factor": 0.25,
+          "alpha": 0.9,
+          "swaps": 1
+        },
+        "train_score_pct": -0.1924718
+      },
+      "ils": {
+        "params": {
+          "swaps": 1
+        },
+        "train_score_pct": -0.1771948
+      }
+    },
+    "100_10": {
+      "seconds": 60.0,
+      "ils_sa": {
+        "params": {
+          "temp_factor": 0.25,
+          "alpha": 0.99,
+          "swaps": 1
+        },
+        "train_score_pct": -2.1155915
+      },
+      "ils": {
+        "params": {
+          "swaps": 1
+        },
+        "train_score_pct": -2.0930074
+      }
+    },
+    "100_20": {
+      "seconds": 60.0,
+      "ils_sa": {
+        "params": {
+          "temp_factor": 1.0,
+          "alpha": 0.9,
+          "swaps": 1
+        },
+        "train_score_pct": -3.7510565
+      },
+      "ils": {
+        "params": {
+          "swaps": 1
+        },
+        "train_score_pct": -3.6207274
+      }
+    }
+  },
+  "data_hashes_train": {
+    "ins_20_5_03": "d5724fa849e30e909ece103c4904dbc90e3aa25578514a6fe4e550e82e7abec3",
+    "ins_20_5_04": "a38e33ea2600631f2be7c6ca12b02c9ef769ee2518a8124eb061b7c079afa24d",
+    "ins_20_5_05": "bbc1bf5102f69acb7645d54de2df004dc2f6a963838b51a331375f5ebc12b30b",
+    "ins_20_10_03": "bbac78c58e9cf1871726494d082a5b1c8893c140cbd75211cec9b3c69d432547",
+    "ins_20_10_04": "6befcb765ca9a07c551be2f9e74674b8a730f2a62ad34cf438328e80a77a8437",
+    "ins_20_10_05": "f6fc602f54d9224be539556e889adb42a473b1a943b176090cd710d6488af156",
+    "ins_20_20_03": "09d867454fa4e349c9db5339b68a1c6dda2c1f69798353ad285961ddbc7b8053",
+    "ins_20_20_04": "4e0949e13acbcb52846fda8195ca5f47d895588a3414e1732fa563e5384ee8cf",
+    "ins_20_20_05": "7c753472378c9255e735c1d3d159554455d3c91d125ae8285eb8405fa6918ce7",
+    "ins_50_5_03": "f88274007260c1ef68bf1549ca625ffcda1d88ecf882eb98719de6fe196e6d3a",
+    "ins_50_5_04": "d15c3b7c0887c9e40ed11e2c6013b32a51fb9663337ef0caadd7f68984578368",
+    "ins_50_5_05": "adcb9916ec09c18bd206e0d5fa7a242a3e430ef16a43f798a8958597c6028e01",
+    "ins_50_10_03": "c37eefc1946e2303d824cd1f9eafe0b0f1145a963b9cb07c6a88bdfb49529e1e",
+    "ins_50_10_04": "21aa0c43c5619aac287fb0556b0e9d02826010d95de65414ea9236013b19be56",
+    "ins_50_10_05": "8e36d9fe0f625116d100fae15b51a997ad41333c3b0d32a9e96d597882c9af98",
+    "ins_50_20_03": "0cc494b193ac917c0dcf9a21b5e803272d89e19a43288556523b1b0e3af970f2",
+    "ins_50_20_04": "9191a3aa0c858598753f2a8ea8fd16c7678de18ef52f6dcc57eab1dbec7c8d53",
+    "ins_50_20_05": "d9d76e2f5a023c824f9cf4c1ebea7744d9cb3bbb501337007a8db39cbf022a67",
+    "ins_100_5_03": "706dbb53cf56aabb74898b580fa634803cec3face761220035581d3abb8b91a7",
+    "ins_100_5_04": "1b76e4783ebd19b2dfdcd60b834cdc8e2cd03a2cfe1b0665a5a470908fd2dfdf",
+    "ins_100_5_05": "799480a4fa9828e618da767bfb163039dba3162d068c19623fde240a0b425f9f",
+    "ins_100_10_03": "6bdae317839e6a0276e16501a705c8cd1dd8cb7f940c7c7a0f5c9659d3493720",
+    "ins_100_10_04": "f5ac91ca923675006736cc8dc5446cde28399bee8f98b454803dd7923d2fe615",
+    "ins_100_10_05": "9de65fb9e3b4fceceaec5def6110b633ad643755a1eec643245875767d26ae06",
+    "ins_100_20_03": "af964f41977f4a723b7c377a69d289d7c4214e7fc81a76a90ea90901e983055d",
+    "ins_100_20_04": "aef858d3fda6f317e152264a92f93febdc5f0c370b36fadf34f5c1621e6ffff6",
+    "ins_100_20_05": "2535df0ef098215186ef006dceac80b63e0d74ad10137b64999dbe51d2b4ba78"
+  },
+  "metric": "mean % makespan improvement relative to NEH-D, lower is better",
+  "methodology": "Coarse 1-seed screening; full 3-seed verification on TRAIN only; final data never read by tuning."
+}
