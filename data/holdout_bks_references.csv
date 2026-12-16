@@ -1,0 +1,37 @@
+﻿instance,reference_value,reference_type,source_version,source_url,reported_lower_bound_LB,optimality_note
+ins_20_5_06,1234,BKS,Brunner v13 (2026-11-18),https://doi.org/10.5281/zenodo.24342515,1234,LB=BKS in source; certificate not independently verified
+ins_20_5_07,1206,BKS,Brunner v13 (2026-11-18),https://doi.org/10.5281/zenodo.24342515,1206,LB=BKS in source; certificate not independently verified
+ins_20_5_08,1230,BKS,Brunner v13 (2026-11-18),https://doi.org/10.5281/zenodo.24342515,1230,LB=BKS in source; certificate not independently verified
+ins_20_5_09,1108,BKS,Brunner v13 (2026-11-18),https://doi.org/10.5281/zenodo.24342515,1108,LB=BKS in source; certificate not independently verified
+ins_20_10_06,1484,BKS,Brunner v13 (2026-11-18),https://doi.org/10.5281/zenodo.24342515,1484,LB=BKS in source; certificate not independently verified
+ins_20_10_07,1538,BKS,Brunner v13 (2026-11-18),https://doi.org/10.5281/zenodo.24342515,1538,LB=BKS in source; certificate not independently verified
+ins_20_10_08,1593,BKS,Brunner v13 (2026-11-18),https://doi.org/10.5281/zenodo.24342515,1593,LB=BKS in source; certificate not independently verified
+ins_20_10_09,1591,BKS,Brunner v13 (2026-11-18),https://doi.org/10.5281/zenodo.24342515,1591,LB=BKS in source; certificate not independently verified
+ins_20_20_06,2273,BKS,Brunner v13 (2026-11-18),https://doi.org/10.5281/zenodo.24342515,2273,LB=BKS in source; certificate not independently verified
+ins_20_20_07,2200,BKS,Brunner v13 (2026-11-18),https://doi.org/10.5281/zenodo.24342515,2200,LB=BKS in source; certificate not independently verified
+ins_20_20_08,2237,BKS,Brunner v13 (2026-11-18),https://doi.org/10.5281/zenodo.24342515,2237,LB=BKS in source; certificate not independently verified
+ins_20_20_09,2178,BKS,Brunner v13 (2026-11-18),https://doi.org/10.5281/zenodo.24342515,2178,LB=BKS in source; certificate not independently verified
+ins_50_5_06,2725,BKS,Brunner v13 (2026-11-18),https://doi.org/10.5281/zenodo.24342515,2725,LB=BKS in source; certificate not independently verified
+ins_50_5_07,2683,BKS,Brunner v13 (2026-11-18),https://doi.org/10.5281/zenodo.24342515,2683,LB=BKS in source; certificate not independently verified
+ins_50_5_08,2552,BKS,Brunner v13 (2026-11-18),https://doi.org/10.5281/zenodo.24342515,2552,LB=BKS in source; certificate not independently verified
+ins_50_5_09,2782,BKS,Brunner v13 (2026-11-18),https://doi.org/10.5281/zenodo.24342515,2782,LB=BKS in source; certificate not independently verified
+ins_50_10_06,3093,BKS,Brunner v13 (2026-11-18),https://doi.org/10.5281/zenodo.24342515,3093,LB=BKS in source; certificate not independently verified
+ins_50_10_07,3037,BKS,Brunner v13 (2026-11-18),https://doi.org/10.5281/zenodo.24342515,3037,LB=BKS in source; certificate not independently verified
+ins_50_10_08,2897,BKS,Brunner v13 (2026-11-18),https://doi.org/10.5281/zenodo.24342515,2897,LB=BKS in source; certificate not independently verified
+ins_50_10_09,3065,BKS,Brunner v13 (2026-11-18),https://doi.org/10.5281/zenodo.24342515,3065,LB=BKS in source; certificate not independently verified
+ins_50_20_06,3704,BKS,Brunner v13 (2026-11-18),https://doi.org/10.5281/zenodo.24342515,3704,LB=BKS in source; certificate not independently verified
+ins_50_20_07,3691,BKS,Brunner v13 (2026-11-18),https://doi.org/10.5281/zenodo.24342515,3691,LB=BKS in source; certificate not independently verified
+ins_50_20_08,3741,BKS,Brunner v13 (2026-11-18),https://doi.org/10.5281/zenodo.24342515,3645,LB<BKS: optimality unproven
+ins_50_20_09,3755,BKS,Brunner v13 (2026-11-18),https://doi.org/10.5281/zenodo.24342515,3696,LB<BKS: optimality unproven
+ins_100_5_06,5246,BKS,Brunner v13 (2026-11-18),https://doi.org/10.5281/zenodo.24342515,5246,LB=BKS in source; certificate not independently verified
+ins_100_5_07,5094,BKS,Brunner v13 (2026-11-18),https://doi.org/10.5281/zenodo.24342515,5094,LB=BKS in source; certificate not independently verified
+ins_100_5_08,5448,BKS,Brunner v13 (2026-11-18),https://doi.org/10.5281/zenodo.24342515,5448,LB=BKS in source; certificate not independently verified
+ins_100_5_09,5322,BKS,Brunner v13 (2026-11-18),https://doi.org/10.5281/zenodo.24342515,5322,LB=BKS in source; certificate not independently verified
+ins_100_10_06,5595,BKS,Brunner v13 (2026-11-18),https://doi.org/10.5281/zenodo.24342515,5595,LB=BKS in source; certificate not independently verified
+ins_100_10_07,5617,BKS,Brunner v13 (2026-11-18),https://doi.org/10.5281/zenodo.24342515,5617,LB=BKS in source; certificate not independently verified
+ins_100_10_08,5871,BKS,Brunner v13 (2026-11-18),https://doi.org/10.5281/zenodo.24342515,5871,LB=BKS in source; certificate not independently verified
+ins_100_10_09,5845,BKS,Brunner v13 (2026-11-18),https://doi.org/10.5281/zenodo.24342515,5845,LB=BKS in source; certificate not independently verified
+ins_100_20_06,6221,BKS,Brunner v13 (2026-11-18),https://doi.org/10.5281/zenodo.24342515,6216,LB<BKS: optimality unproven
+ins_100_20_07,6357,BKS,Brunner v13 (2026-11-18),https://doi.org/10.5281/zenodo.24342515,6316,LB<BKS: optimality unproven
+ins_100_20_08,6246,BKS,Brunner v13 (2026-11-18),https://doi.org/10.5281/zenodo.24342515,6232,LB<BKS: optimality unproven
+ins_100_20_09,6404,BKS,Brunner v13 (2026-11-18),https://doi.org/10.5281/zenodo.24342515,6404,LB=BKS in source; certificate not independently verified
